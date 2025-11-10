@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root {
+    --branco: #e7ecefff;
+    --azul-forte: #274c77ff;
+    --azul-cimento: #6096baff;
+    --azul-fraco: #a3cef1ff;
+    --preto: #000000;
+    --titulo:"Oswald", sans-serif;
+    --texto:"Playfair Display", serif;
+}
+
+body{
+    background-color: var(--azul-fraco);
+    font-family: var(--texto);
+    margin: 0;
+    padding: 0;
+    color: var(--preto);
+}
+header{
+    background-color: var(--azul-cimento);
+    padding: 20px;
+    text-align: center;
+    color: var(--preto);
+    font-family: var(--titulo);
+}
