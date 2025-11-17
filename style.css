@@ -24,3 +24,53 @@ header{
     color: var(--preto);
     font-family: var(--titulo);
 }
+img{
+    width: 50%;
+    border-radius: 15%px;
+    box-shadow: 2px 2px 5px var(--preto);
+
+}
+.principal{
+    padding: 5em 0;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.poema.ativo{
+    display: block;
+}
+.poema{
+    display: none;
+}
+
+.poema h3{
+    font-family: var(--titulo);
+    font-size: 2.5em;
+}
+
+.poema h4{
+    font-size: 0.5;
+    font-style: italic;
+}
+
+.poema p{
+    font-size: 1.5em;
+    padding: 5px 33%;
+}
+
+button{
+    padding: 1em;
+    background-color: var(--branco);
+    font-family: var(--titulo);
+    border: none;
+    border-radius: 5px 5px 0 px;
+    color: var(--preto);
+}
+
+button:hover{
+    background-color: var(--azul-cimento);
+    color:var(--azul-forte);
+    transition: 0.5s;
+    cursor: pointer;
+    
+}
